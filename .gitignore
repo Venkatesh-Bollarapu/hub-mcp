@@ -1,0 +1,28 @@
+# ===== Secrets & per-user data — NEVER COMMIT =====
+.env
+.env.*
+cookies.json
+cookie.txt
+*.cookie
+
+# Captured browser profile (Playwright/Chrome) — cookies, saved logins, history
+hub_profile/
+*/hub_profile/
+
+# Saved portal HTML dumps
+*.html
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ===== Tooling / OS =====
+.vscode/
+.idea/
+.DS_Store
+*.log
