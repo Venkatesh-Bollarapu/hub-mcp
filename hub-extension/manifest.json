@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Hub Connector",
+  "version": "1.0",
+  "permissions": ["cookies"],
+  "host_permissions": [
+    "https://hub.rgukt.ac.in/*",
+    "http://localhost:8000/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_popup": "popup.html" }
+}
